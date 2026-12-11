@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      # The Android Gradle plugin downloads the SDK platform and build tools it needs; the
+      # runner's preinstalled SDK provides the licences.
+      - run: ./gradlew --no-daemon :omc-core:test :omc-android:testDebugUnitTest :omc-android:assembleRelease :omc-android:lint
+      - run: ./gradlew --no-daemon publishToMavenLocal
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: reports
+          path: |
+            omc-core/build/reports
+            omc-android/build/reports

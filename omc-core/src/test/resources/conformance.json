@@ -1,0 +1,6107 @@
+{
+ "layouts": [
+  {
+   "name": "en basic",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 141.24,
+    "h": 400,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "aaaa bbbb cccc",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "aaaa",
+      "x": 25.620000000000005,
+      "y": 188.20000000000002,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "bbbb",
+      "x": 75.62,
+      "y": 188.20000000000002,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "cccc",
+      "x": 50.620000000000005,
+      "y": 211.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 20.62104,
+     "y": 58.4,
+     "w": 99.99792000000001,
+     "h": 283.2
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en shrink long word",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 141.24,
+    "h": 400,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "abcdefghijkl",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 16.08714,
+    "pieces": [
+     {
+      "text": "abcdefghijkl",
+      "x": 22.35,
+      "y": 200,
+      "font": "600 16.09px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 20.62104,
+     "y": 58.4,
+     "w": 99.99792000000001,
+     "h": 283.2
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en overflow",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 20,
+    "h": 20,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "this text is far too long to ever fit here",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 6,
+    "pieces": [
+     {
+      "text": "this",
+      "x": 4,
+      "y": -21.86,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "text",
+      "x": 4,
+      "y": -14.78,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "is",
+      "x": 7,
+      "y": -7.699999999999999,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "far",
+      "x": 5.5,
+      "y": -0.6199999999999992,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "too",
+      "x": 5.5,
+      "y": 6.460000000000001,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "long",
+      "x": 4,
+      "y": 13.540000000000001,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "to",
+      "x": 7,
+      "y": 20.62,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "ever",
+      "x": 4,
+      "y": 27.700000000000003,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "fit",
+      "x": 5.5,
+      "y": 34.78,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "here",
+      "x": 4,
+      "y": 41.86,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": false,
+    "vertical": false,
+    "box": {
+     "x": 2.92,
+     "y": 2.92,
+     "w": 14.16,
+     "h": 14.16
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en sentence",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 100,
+    "y": 100,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "Senpai... is it really here?",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "Senpai...",
+      "x": 140,
+      "y": 226.40000000000003,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "is",
+      "x": 240,
+      "y": 226.40000000000003,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "it",
+      "x": 155,
+      "y": 250.00000000000003,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "really",
+      "x": 185,
+      "y": 250.00000000000003,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "here?",
+      "x": 175,
+      "y": 273.6,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 129.2,
+     "y": 143.8,
+     "w": 141.6,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "pt sentence",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 100,
+    "y": 100,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "Senpai... é mesmo aqui?",
+   "lang": "pt-BR",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "Senpai...",
+      "x": 145,
+      "y": 238.20000000000005,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "é",
+      "x": 245,
+      "y": 238.20000000000005,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "mesmo",
+      "x": 145,
+      "y": 261.80000000000007,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "aqui?",
+      "x": 205,
+      "y": 261.80000000000007,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 129.2,
+     "y": 143.8,
+     "w": 141.6,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en align left",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "left",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "Left aligned\nlines here",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "Left",
+      "x": 43.8,
+      "y": 88.2,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "aligned",
+      "x": 93.8,
+      "y": 88.2,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "lines",
+      "x": 43.8,
+      "y": 111.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "here",
+      "x": 103.8,
+      "y": 111.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en align right",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "right",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "Right aligned lines that wrap a bit more",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "Right",
+      "x": 66.19999999999999,
+      "y": 88.2,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "aligned",
+      "x": 126.19999999999999,
+      "y": 88.2,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "lines",
+      "x": 206.2,
+      "y": 88.2,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "that",
+      "x": 56.19999999999999,
+      "y": 111.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "wrap",
+      "x": 106.19999999999999,
+      "y": 111.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "a",
+      "x": 156.2,
+      "y": 111.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "bit",
+      "x": 176.2,
+      "y": 111.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "more",
+      "x": 216.2,
+      "y": 111.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en spaces",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "  many   spaces\t\there  \n\n  and blank lines  ",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "many",
+      "x": 55,
+      "y": 76.39999999999999,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "spaces",
+      "x": 125,
+      "y": 76.39999999999999,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "here",
+      "x": 205,
+      "y": 76.39999999999999,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "and",
+      "x": 75,
+      "y": 123.59999999999998,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "blank",
+      "x": 115,
+      "y": 123.59999999999998,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "lines",
+      "x": 175,
+      "y": 123.59999999999998,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en crlf",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "one\r\ntwo\rthree",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "one",
+      "x": 135,
+      "y": 76.39999999999999,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "two",
+      "x": 135,
+      "y": 99.99999999999999,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "three",
+      "x": 125,
+      "y": 123.59999999999998,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en rect",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "rect",
+    "x": 0,
+    "y": 0,
+    "w": 500,
+    "h": 120,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "A rectangular caption box with a fair amount of text in it.",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "A",
+      "x": 30,
+      "y": 48.199999999999996,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "rectangular",
+      "x": 50,
+      "y": 48.199999999999996,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "caption",
+      "x": 170,
+      "y": 48.199999999999996,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "box",
+      "x": 250,
+      "y": 48.199999999999996,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "with",
+      "x": 290,
+      "y": 48.199999999999996,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "a",
+      "x": 340,
+      "y": 48.199999999999996,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "fair",
+      "x": 360,
+      "y": 48.199999999999996,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "amount",
+      "x": 410,
+      "y": 48.199999999999996,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "of",
+      "x": 180,
+      "y": 71.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "text",
+      "x": 210,
+      "y": 71.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "in",
+      "x": 260,
+      "y": 71.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "it.",
+      "x": 290,
+      "y": 71.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 24,
+     "y": 7.199999999999999,
+     "w": 452,
+     "h": 105.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en polygon textBox",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "polygon",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 160,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      200,
+      10
+     ],
+     [
+      150,
+      160
+     ]
+    ],
+    "textBox": {
+     "x": 20,
+     "y": 20,
+     "w": 120,
+     "h": 90
+    }
+   },
+   "text": "Polygon text",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "Polygon",
+      "x": 20,
+      "y": 65,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "text",
+      "x": 100,
+      "y": 65,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 20,
+     "y": 20,
+     "w": 120,
+     "h": 90
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "shout",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "shout",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "what are you doing?!",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "WHAT",
+      "x": 50,
+      "y": 100,
+      "font": "800 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "ARE",
+      "x": 100,
+      "y": 100,
+      "font": "800 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "YOU",
+      "x": 140,
+      "y": 100,
+      "font": "800 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "DOING?!",
+      "x": 180,
+      "y": 100,
+      "font": "800 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "shout tr",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "shout",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "istanbul iyi",
+   "lang": "tr",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "İSTANBUL",
+      "x": 90,
+      "y": 100,
+      "font": "800 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "İYİ",
+      "x": 180,
+      "y": 100,
+      "font": "800 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "sfx",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "sfx",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 40,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "boom",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 40,
+    "pieces": [
+     {
+      "text": "BOOM",
+      "x": 106.8,
+      "y": 100,
+      "font": "800 40.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 1.6
+   }
+  },
+  {
+   "name": "thought",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "thought",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "I wonder...",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "I",
+      "x": 95,
+      "y": 100,
+      "font": "italic 600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "wonder...",
+      "x": 115,
+      "y": 100,
+      "font": "italic 600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "thought ja",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "thought",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "horizontal"
+   },
+   "text": "そうかな",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "そ",
+      "x": 110,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "う",
+      "x": 130,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "か",
+      "x": 150,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "な",
+      "x": 170,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "narration bold italic",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "narration",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "**Bold** and *italic* and ***both*** \\*",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "Bold",
+      "x": 55,
+      "y": 88.2,
+      "font": "800 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "and",
+      "x": 105,
+      "y": 88.2,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "italic",
+      "x": 145,
+      "y": 88.2,
+      "font": "italic 600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "and",
+      "x": 215,
+      "y": 88.2,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "both",
+      "x": 120,
+      "y": 111.8,
+      "font": "italic 800 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "*",
+      "x": 170,
+      "y": 111.8,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "en ruby",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "The {kanji|reading} word",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "The",
+      "x": 80,
+      "y": 105,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "kanji",
+      "x": 120,
+      "y": 105,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "reading",
+      "x": 127.5,
+      "y": 90,
+      "font": "600 10.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "word",
+      "x": 180,
+      "y": 105,
+      "font": "600 20.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja horizontal kinsoku",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 141.24,
+    "h": 600,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "horizontal"
+   },
+   "text": "あいうえお。かきく",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "あ",
+      "x": 10.620000000000005,
+      "y": 288.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "い",
+      "x": 30.620000000000005,
+      "y": 288.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "う",
+      "x": 50.620000000000005,
+      "y": 288.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "え",
+      "x": 70.62,
+      "y": 288.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "お",
+      "x": 90.62,
+      "y": 288.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "。",
+      "x": 110.62,
+      "y": 288.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "か",
+      "x": 40.620000000000005,
+      "y": 311.8,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "き",
+      "x": 60.620000000000005,
+      "y": 311.8,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "く",
+      "x": 80.62,
+      "y": 311.8,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 20.62104,
+     "y": 87.6,
+     "w": 99.99792000000001,
+     "h": 424.8
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja horizontal small",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 100,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "horizontal"
+   },
+   "text": "これは、とても長い文章です。「本当に？」",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 14.961040200000003,
+    "pieces": [
+     {
+      "text": "こ",
+      "x": 22.599999999999998,
+      "y": 23.518958845999993,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "れ",
+      "x": 37.56,
+      "y": 23.518958845999993,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "は",
+      "x": 52.52,
+      "y": 23.518958845999993,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "、",
+      "x": 67.48,
+      "y": 23.518958845999993,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "と",
+      "x": 82.44,
+      "y": 23.518958845999993,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "て",
+      "x": 22.599999999999998,
+      "y": 41.172986282,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "も",
+      "x": 37.56,
+      "y": 41.172986282,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "長",
+      "x": 52.52,
+      "y": 41.172986282,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "い",
+      "x": 67.48,
+      "y": 41.172986282,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "文",
+      "x": 82.44,
+      "y": 41.172986282,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "章",
+      "x": 22.599999999999998,
+      "y": 58.827013718,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "で",
+      "x": 37.56,
+      "y": 58.827013718,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "す",
+      "x": 52.52,
+      "y": 58.827013718,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "。",
+      "x": 67.48,
+      "y": 58.827013718,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "「",
+      "x": 82.44,
+      "y": 58.827013718,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "本",
+      "x": 22.599999999999998,
+      "y": 76.48104115400001,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "当",
+      "x": 37.56,
+      "y": 76.48104115400001,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "に",
+      "x": 52.52,
+      "y": 76.48104115400001,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "？",
+      "x": 67.48,
+      "y": 76.48104115400001,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "」",
+      "x": 82.44,
+      "y": 76.48104115400001,
+      "font": "600 14.96px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 17.52,
+     "y": 14.6,
+     "w": 84.96000000000001,
+     "h": 70.8
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja ideographic space",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 100,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "horizontal"
+   },
+   "text": "あい　うえ　お",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "あ",
+      "x": 29.999999999999996,
+      "y": 50,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "い",
+      "x": 50,
+      "y": 50,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "う",
+      "x": 90,
+      "y": 50,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "え",
+      "x": 110,
+      "y": 50,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "お",
+      "x": 150,
+      "y": 50,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 29.2,
+     "y": 14.6,
+     "w": 141.6,
+     "h": 70.8
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical basic",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "先輩…本当",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "先",
+      "x": 40,
+      "y": 110,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "輩",
+      "x": 40,
+      "y": 130,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "…",
+      "x": 50,
+      "y": 145,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "本",
+      "x": 40,
+      "y": 170,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "当",
+      "x": 40,
+      "y": 190,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 14.6,
+     "y": 43.8,
+     "w": 70.8,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical sentence",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 100,
+    "y": 100,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "{先輩|せんぱい}…本当にここですか？",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "先",
+      "x": 203.5,
+      "y": 160,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "輩",
+      "x": 203.5,
+      "y": 180,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "せ",
+      "x": 223.5,
+      "y": 155,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "ん",
+      "x": 223.5,
+      "y": 165,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "ぱ",
+      "x": 223.5,
+      "y": 175,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "い",
+      "x": 223.5,
+      "y": 185,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "…",
+      "x": 213.5,
+      "y": 195,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "本",
+      "x": 203.5,
+      "y": 220,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "当",
+      "x": 203.5,
+      "y": 240,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "に",
+      "x": 203.5,
+      "y": 260,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "こ",
+      "x": 203.5,
+      "y": 280,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "こ",
+      "x": 203.5,
+      "y": 300,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "で",
+      "x": 203.5,
+      "y": 320,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "す",
+      "x": 203.5,
+      "y": 340,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "か",
+      "x": 166.5,
+      "y": 240,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "？",
+      "x": 166.5,
+      "y": 260,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 129.2,
+     "y": 143.8,
+     "w": 141.6,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical punctuation",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "「はい、そうです。」ー〜（笑）",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "「",
+      "x": 93.5,
+      "y": 30,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "は",
+      "x": 83.5,
+      "y": 60,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "い",
+      "x": 83.5,
+      "y": 80,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "、",
+      "x": 93.5,
+      "y": 90,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "そ",
+      "x": 83.5,
+      "y": 120,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "う",
+      "x": 83.5,
+      "y": 140,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "で",
+      "x": 83.5,
+      "y": 160,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "す",
+      "x": 83.5,
+      "y": 180,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "。",
+      "x": 93.5,
+      "y": 190,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "」",
+      "x": 93.5,
+      "y": 210,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "ー",
+      "x": 93.5,
+      "y": 230,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "〜",
+      "x": 93.5,
+      "y": 250,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "（",
+      "x": 66.5,
+      "y": 120,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "笑",
+      "x": 56.5,
+      "y": 150,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "）",
+      "x": 66.5,
+      "y": 160,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 23.36,
+     "y": 43.8,
+     "w": 113.28,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical tcy",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "第12話と123ページ!?本当!!!",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "第",
+      "x": 83.5,
+      "y": 55,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "12",
+      "x": 83.5,
+      "y": 75,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "話",
+      "x": 83.5,
+      "y": 95,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "と",
+      "x": 83.5,
+      "y": 115,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "1",
+      "x": 93.5,
+      "y": 125,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "2",
+      "x": 93.5,
+      "y": 135,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "3",
+      "x": 93.5,
+      "y": 145,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "ペ",
+      "x": 83.5,
+      "y": 165,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "ー",
+      "x": 93.5,
+      "y": 175,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "ジ",
+      "x": 83.5,
+      "y": 205,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "!?",
+      "x": 83.5,
+      "y": 225,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "本",
+      "x": 83.5,
+      "y": 245,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "当",
+      "x": 56.5,
+      "y": 135,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "!",
+      "x": 66.5,
+      "y": 145,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "!",
+      "x": 66.5,
+      "y": 155,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "!",
+      "x": 66.5,
+      "y": 165,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 23.36,
+     "y": 43.8,
+     "w": 113.28,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical latin",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "OMCは最高",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "O",
+      "x": 80,
+      "y": 105,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "M",
+      "x": 80,
+      "y": 115,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "C",
+      "x": 80,
+      "y": 125,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "は",
+      "x": 70,
+      "y": 145,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "最",
+      "x": 70,
+      "y": 165,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "高",
+      "x": 70,
+      "y": 185,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 23.36,
+     "y": 43.8,
+     "w": 113.28,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical newline",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "一行目\n二行目",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "一",
+      "x": 103.5,
+      "y": 130,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "行",
+      "x": 103.5,
+      "y": 150,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "目",
+      "x": 103.5,
+      "y": 170,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "二",
+      "x": 76.5,
+      "y": 130,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "行",
+      "x": 76.5,
+      "y": 150,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "目",
+      "x": 76.5,
+      "y": 170,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 29.2,
+     "y": 43.8,
+     "w": 141.6,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical align left",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "left",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "上揃え",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "上",
+      "x": 90,
+      "y": 53.8,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "揃",
+      "x": 90,
+      "y": 73.8,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "え",
+      "x": 90,
+      "y": 93.8,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 29.2,
+     "y": 43.8,
+     "w": 141.6,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical align right",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "right",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "下揃え",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "下",
+      "x": 90,
+      "y": 206.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "揃",
+      "x": 90,
+      "y": 226.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "え",
+      "x": 90,
+      "y": 246.2,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 29.2,
+     "y": 43.8,
+     "w": 141.6,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical mono ruby",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "{漢字|かん|じ}を{読|よ}む",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "漢",
+      "x": 65,
+      "y": 110,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "か",
+      "x": 85,
+      "y": 105,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "ん",
+      "x": 85,
+      "y": 115,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "字",
+      "x": 65,
+      "y": 130,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "じ",
+      "x": 85,
+      "y": 130,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "を",
+      "x": 65,
+      "y": 150,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "読",
+      "x": 65,
+      "y": 170,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "よ",
+      "x": 85,
+      "y": 170,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "む",
+      "x": 65,
+      "y": 190,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 23.36,
+     "y": 43.8,
+     "w": 113.28,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical group ruby",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "{一昨日|おととい}から（{何|なに}）",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "一",
+      "x": 65,
+      "y": 80,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "昨",
+      "x": 65,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "日",
+      "x": 65,
+      "y": 120,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "お",
+      "x": 85,
+      "y": 85,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "と",
+      "x": 85,
+      "y": 95,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "と",
+      "x": 85,
+      "y": 105,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "い",
+      "x": 85,
+      "y": 115,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "か",
+      "x": 65,
+      "y": 140,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "ら",
+      "x": 65,
+      "y": 160,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "（",
+      "x": 75,
+      "y": 170,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     },
+     {
+      "text": "何",
+      "x": 65,
+      "y": 200,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "な",
+      "x": 85,
+      "y": 195,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "に",
+      "x": 85,
+      "y": 205,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "）",
+      "x": 75,
+      "y": 210,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": true
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 23.36,
+     "y": 43.8,
+     "w": 113.28,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical forced",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "vertical"
+   },
+   "text": "縦書き",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "縦",
+      "x": 140,
+      "y": 80,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "書",
+      "x": 140,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "き",
+      "x": 140,
+      "y": 120,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja vertical long",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 160,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "とても長い縦書きの文章は何列にも分かれます。",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 16.08714,
+    "pieces": [
+     {
+      "text": "と",
+      "x": 63.672639000000004,
+      "y": 31.738579999999992,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "て",
+      "x": 63.672639000000004,
+      "y": 47.82571999999999,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "も",
+      "x": 63.672639000000004,
+      "y": 63.912859999999995,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "長",
+      "x": 63.672639000000004,
+      "y": 80,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "い",
+      "x": 63.672639000000004,
+      "y": 96.08714,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "縦",
+      "x": 63.672639000000004,
+      "y": 112.17428000000001,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "書",
+      "x": 63.672639000000004,
+      "y": 128.26142000000002,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "き",
+      "x": 41.955,
+      "y": 31.738579999999992,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "の",
+      "x": 41.955,
+      "y": 47.82571999999999,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "文",
+      "x": 41.955,
+      "y": 63.912859999999995,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "章",
+      "x": 41.955,
+      "y": 80,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "は",
+      "x": 41.955,
+      "y": 96.08714,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "何",
+      "x": 41.955,
+      "y": 112.17428000000001,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "列",
+      "x": 41.955,
+      "y": 128.26142000000002,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "に",
+      "x": 20.237361,
+      "y": 23.695009999999996,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "も",
+      "x": 20.237361,
+      "y": 39.782149999999994,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "分",
+      "x": 20.237361,
+      "y": 55.86929,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "か",
+      "x": 20.237361,
+      "y": 71.95643,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "れ",
+      "x": 20.237361,
+      "y": 88.04357,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "ま",
+      "x": 20.237361,
+      "y": 104.13071000000001,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "す",
+      "x": 20.237361,
+      "y": 120.21785000000001,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "。",
+      "x": 28.280931000000002,
+      "y": 128.26142000000002,
+      "font": "600 16.09px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 14.6,
+     "y": 23.36,
+     "w": 70.8,
+     "h": 113.28
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja horizontal ruby",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "horizontal"
+   },
+   "text": "{漢字|かんじ}",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "漢字",
+      "x": 180,
+      "y": 105,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "かんじ",
+      "x": 185,
+      "y": 90,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 58.4,
+     "y": 29.2,
+     "w": 283.2,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja horizontal ruby hidden",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "horizontal"
+   },
+   "text": "{漢字|かんじ}",
+   "lang": "ja",
+   "ruby": false,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "漢",
+      "x": 180,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "字",
+      "x": 200,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 58.4,
+     "y": 29.2,
+     "w": 283.2,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ja horizontal mono ruby wrap",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "horizontal"
+   },
+   "text": "{漢字|かん|じ}の{練習|れんしゅう}をする",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "漢",
+      "x": 30.000000000000004,
+      "y": 71.39999999999999,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "かん",
+      "x": 30.000000000000004,
+      "y": 56.39999999999999,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "字",
+      "x": 50,
+      "y": 71.39999999999999,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "じ",
+      "x": 55,
+      "y": 56.39999999999999,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "の",
+      "x": 70,
+      "y": 71.39999999999999,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "練習",
+      "x": 30.000000000000004,
+      "y": 105,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "れんしゅう",
+      "x": 25.000000000000004,
+      "y": 90,
+      "font": "600 10.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false,
+      "ruby": true
+     },
+     {
+      "text": "を",
+      "x": 75,
+      "y": 105,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "す",
+      "x": 40,
+      "y": 138.6,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "る",
+      "x": 60,
+      "y": 138.6,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 17.52,
+     "y": 29.2,
+     "w": 84.96000000000001,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "zh vertical",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "你好，世界！",
+   "lang": "zh-Hant",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "你",
+      "x": 40,
+      "y": 100,
+      "font": "600 20.00px \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans CJK SC\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "好",
+      "x": 40,
+      "y": 120,
+      "font": "600 20.00px \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans CJK SC\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "，",
+      "x": 50,
+      "y": 130,
+      "font": "600 20.00px \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans CJK SC\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "世",
+      "x": 40,
+      "y": 160,
+      "font": "600 20.00px \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans CJK SC\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "界",
+      "x": 40,
+      "y": 180,
+      "font": "600 20.00px \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans CJK SC\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "！",
+      "x": 40,
+      "y": 200,
+      "font": "600 20.00px \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans CJK SC\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 14.6,
+     "y": 43.8,
+     "w": 70.8,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "ko never vertical",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "안녕하세요 세계",
+   "lang": "ko",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "안",
+      "x": 20,
+      "y": 126.4,
+      "font": "600 20.00px \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "녕",
+      "x": 40,
+      "y": 126.4,
+      "font": "600 20.00px \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "하",
+      "x": 60,
+      "y": 126.4,
+      "font": "600 20.00px \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "세",
+      "x": 14.999999999999998,
+      "y": 150,
+      "font": "600 20.00px \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "요",
+      "x": 35,
+      "y": 150,
+      "font": "600 20.00px \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "세",
+      "x": 65,
+      "y": 150,
+      "font": "600 20.00px \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "계",
+      "x": 40,
+      "y": 173.6,
+      "font": "600 20.00px \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 14.6,
+     "y": 43.8,
+     "w": 70.8,
+     "h": 212.4
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "sfx vertical",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "sfx",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "ドドド",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "ド",
+      "x": 40,
+      "y": 130,
+      "font": "800 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "ド",
+      "x": 40,
+      "y": 150,
+      "font": "800 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "ド",
+      "x": 40,
+      "y": 170,
+      "font": "800 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": true,
+    "box": {
+     "x": 14.6,
+     "y": 43.8,
+     "w": 70.8,
+     "h": 212.4
+    },
+    "letterSpacing": 0.8
+   }
+  },
+  {
+   "name": "supplementary",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "writingMode": "horizontal"
+   },
+   "text": "𠮟る葛󠄀城",
+   "lang": "ja",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "𠮟",
+      "x": 50,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "る",
+      "x": 70,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "葛󠄀",
+      "x": 90,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     },
+     {
+      "text": "城",
+      "x": 130,
+      "y": 100,
+      "font": "600 20.00px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", \"Noto Sans CJK JP\", Meiryo, sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 29.2,
+     "y": 29.2,
+     "w": 141.6,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "embedded family",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": "ace",
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "Embedded",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [
+    {
+     "id": "ace",
+     "name": "Ace",
+     "role": "dialogue",
+     "langCodes": [],
+     "filePath": "fonts/ace.ttf",
+     "format": "ttf"
+    }
+   ],
+   "families": {
+    "ace": "omc1-ace"
+   },
+   "layout": {
+    "size": 20,
+    "pieces": [
+     {
+      "text": "Embedded",
+      "x": 110,
+      "y": 100,
+      "font": "600 20.00px \"omc1-ace\", \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  },
+  {
+   "name": "bad fontSize",
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 0,
+    "y": 0,
+    "w": 300,
+    "h": 200,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 3,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "text": "tiny",
+   "lang": "en",
+   "ruby": true,
+   "fonts": [],
+   "families": {},
+   "layout": {
+    "size": 6,
+    "pieces": [
+     {
+      "text": "tiny",
+      "x": 144,
+      "y": 100,
+      "font": "600 6.00px \"Comic Neue\", \"Comic Sans MS\", \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+      "sideways": false
+     }
+    ],
+    "fits": true,
+    "vertical": false,
+    "box": {
+     "x": 43.8,
+     "y": 29.2,
+     "w": 212.4,
+     "h": 141.6
+    },
+    "letterSpacing": 0
+   }
+  }
+ ],
+ "masks": [
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 100,
+    "y": 100,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "grow": 0,
+   "path": "M100 250A100 150 0 1 0 300 250A100 150 0 1 0 100 250Z",
+   "box": {
+    "x": 129.2,
+    "y": 143.8,
+    "w": 141.6,
+    "h": 212.4
+   }
+  },
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 100,
+    "y": 100,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "grow": 1.5,
+   "path": "M98.5 250A101.5 151.5 0 1 0 301.5 250A101.5 151.5 0 1 0 98.5 250Z",
+   "box": {
+    "x": 129.2,
+    "y": 143.8,
+    "w": 141.6,
+    "h": 212.4
+   }
+  },
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "ellipse",
+    "x": 100,
+    "y": 100,
+    "w": 200,
+    "h": 300,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "grow": 4,
+   "path": "M96 250A104 154 0 1 0 304 250A104 154 0 1 0 96 250Z",
+   "box": {
+    "x": 129.2,
+    "y": 143.8,
+    "w": 141.6,
+    "h": 212.4
+   }
+  },
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "rect",
+    "x": 10.123,
+    "y": 20.456,
+    "w": 30.789,
+    "h": 40.111,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "grow": 0,
+   "path": "M10.12 20.46H40.91V60.57H10.12Z",
+   "box": {
+    "x": 11.97034,
+    "y": 22.862659999999998,
+    "w": 27.094320000000003,
+    "h": 35.29768
+   }
+  },
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "rect",
+    "x": 10.123,
+    "y": 20.456,
+    "w": 30.789,
+    "h": 40.111,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "grow": 1.5,
+   "path": "M8.62 18.96H42.41V62.07H8.62Z",
+   "box": {
+    "x": 11.97034,
+    "y": 22.862659999999998,
+    "w": 27.094320000000003,
+    "h": 35.29768
+   }
+  },
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "rect",
+    "x": 10.123,
+    "y": 20.456,
+    "w": 30.789,
+    "h": 40.111,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？"
+   },
+   "grow": 4,
+   "path": "M6.12 16.46H44.91V64.57H6.12Z",
+   "box": {
+    "x": 11.97034,
+    "y": 22.862659999999998,
+    "w": 27.094320000000003,
+    "h": 35.29768
+   }
+  },
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "polygon",
+    "x": 0,
+    "y": 0,
+    "w": 10.555,
+    "h": 9.999,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      10.555,
+      0
+     ],
+     [
+      5,
+      9.999
+     ]
+    ]
+   },
+   "grow": 0,
+   "path": "M0 0L10.56 0L5 10Z",
+   "box": {
+    "x": 1.54103,
+    "y": 1.459854,
+    "w": 7.4729399999999995,
+    "h": 7.079292000000001
+   }
+  },
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "polygon",
+    "x": 0,
+    "y": 0,
+    "w": 10.555,
+    "h": 9.999,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      10.555,
+      0
+     ],
+     [
+      5,
+      9.999
+     ]
+    ]
+   },
+   "grow": 1.5,
+   "path": "M-1.26 -0.81L11.83 -0.79L4.96 11.5Z",
+   "box": {
+    "x": 1.54103,
+    "y": 1.459854,
+    "w": 7.4729399999999995,
+    "h": 7.079292000000001
+   }
+  },
+  {
+   "bubble": {
+    "id": "b1",
+    "order": 1,
+    "role": "dialogue",
+    "shape": "polygon",
+    "x": 0,
+    "y": 0,
+    "w": 10.555,
+    "h": 9.999,
+    "fillColor": "#FFFFFF",
+    "fontId": null,
+    "fontSize": 20,
+    "align": "center",
+    "translations": {
+     "en": "Senpai... is it really here?",
+     "pt-BR": "Senpai... é mesmo aqui?"
+    },
+    "notes": {
+     "en": "Senpai: an upperclassman."
+    },
+    "sourceText": "{先輩|せんぱい}…本当にここですか？",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      10.555,
+      0
+     ],
+     [
+      5,
+      9.999
+     ]
+    ]
+   },
+   "grow": 4,
+   "path": "M-3.36 -2.16L13.95 -2.11L4.89 14Z",
+   "box": {
+    "x": 1.54103,
+    "y": 1.459854,
+    "w": 7.4729399999999995,
+    "h": 7.079292000000001
+   }
+  }
+ ],
+ "validation": [
+  {
+   "name": "helper",
+   "manifest": {
+    "specVersion": "1.0.0",
+    "series": {
+     "id": "lanterns",
+     "title": "Lanterns of the Night Ward",
+     "originalTitle": "夜回りの灯",
+     "author": "",
+     "artist": "",
+     "publisher": "",
+     "genres": [],
+     "synopsis": "",
+     "readingDirection": "rtl",
+     "coverPath": null
+    },
+    "chapter": {
+     "number": 1,
+     "volume": 1,
+     "title": "The Lanterns Light Themselves",
+     "releaseDate": "2026-12-02",
+     "coverPath": null,
+     "defaultLanguage": "en",
+     "availableLanguages": [
+      "en",
+      "pt-BR"
+     ],
+     "sourceLanguage": "ja"
+    },
+    "fonts": [],
+    "pages": [
+     {
+      "index": 1,
+      "imagePath": "pages/001.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": [
+       {
+        "id": "b1",
+        "order": 1,
+        "role": "dialogue",
+        "shape": "ellipse",
+        "x": 100,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Senpai... is it really here?",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？"
+       }
+      ]
+     },
+     {
+      "index": 2,
+      "imagePath": "pages/002.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": []
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "name": "many problems",
+   "manifest": {
+    "specVersion": "1.0.0",
+    "series": {
+     "id": "bad id!",
+     "title": "",
+     "originalTitle": "夜回りの灯",
+     "author": "",
+     "artist": "",
+     "publisher": "",
+     "genres": [],
+     "synopsis": "",
+     "readingDirection": "ttb",
+     "coverPath": "../x.png"
+    },
+    "chapter": {
+     "number": 1,
+     "volume": 1,
+     "title": "The Lanterns Light Themselves",
+     "releaseDate": "2026/12/02",
+     "coverPath": null,
+     "defaultLanguage": "fr",
+     "availableLanguages": [
+      "en",
+      "EN",
+      "x1"
+     ],
+     "sourceLanguage": "j",
+     "spreadStart": "maybe"
+    },
+    "fonts": [
+     {
+      "id": "a",
+      "name": "A",
+      "role": "general",
+      "langCodes": [],
+      "filePath": "fonts/a.ttf",
+      "format": "ttf"
+     },
+     {
+      "id": "a",
+      "name": "A",
+      "role": "general",
+      "langCodes": [],
+      "filePath": "fonts/a2.ttf",
+      "format": "eot"
+     },
+     {
+      "id": "",
+      "name": "",
+      "role": "general",
+      "langCodes": [],
+      "filePath": "fonts//b.ttf",
+      "format": "otf"
+     }
+    ],
+    "pages": [
+     {
+      "index": 1,
+      "imagePath": "pages/001.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": [
+       {
+        "id": "b1",
+        "order": 1,
+        "role": "dialogue",
+        "shape": "ellipse",
+        "x": 100,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Senpai... is it really here?",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？"
+       },
+       {
+        "id": "b1",
+        "order": 1,
+        "role": "dialogue",
+        "shape": "ellipse",
+        "x": 500,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "white",
+        "fontId": "nope",
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Senpai... is it really here?",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？",
+        "textColor": "#FFF",
+        "stroke": {
+         "color": "#000000",
+         "width": 2
+        },
+        "fontIds": {
+         "ja": "nope2"
+        },
+        "rotation": 5
+       },
+       {
+        "id": "b3",
+        "order": 2,
+        "role": "dialogue",
+        "shape": "ellipse",
+        "x": 100,
+        "y": 100,
+        "w": 0,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 0,
+        "align": "center",
+        "translations": {
+         "en": "**hi** {a|b}",
+         "fr": "salut",
+         "1x": "",
+         "de": "a\r\nb"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "x\ry",
+        "maskMode": "patch",
+        "writingMode": "vertical",
+        "textBox": {
+         "x": 0,
+         "y": 0,
+         "w": 0,
+         "h": 1
+        }
+       },
+       {
+        "id": "b4",
+        "order": 3,
+        "role": "dialogue",
+        "shape": "polygon",
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 9,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Senpai... is it really here?",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？",
+        "points": [
+         [
+          0,
+          0
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          5,
+          9
+         ]
+        ],
+        "patchPath": "patches/a.png"
+       },
+       {
+        "id": "b5",
+        "order": 4,
+        "role": "dialogue",
+        "shape": "polygon",
+        "x": 100,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Senpai... is it really here?",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？",
+        "points": [
+         [
+          0,
+          0
+         ],
+         [
+          10,
+          0
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "index": 7,
+      "imagePath": "pages/001.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": []
+     }
+    ],
+    "requires": [
+     "ruby",
+     "hologram",
+     "polygon"
+    ],
+    "credits": [
+     {
+      "role": "translator",
+      "name": "T",
+      "language": "en"
+     },
+     {
+      "role": "wizard",
+      "name": ""
+     }
+    ]
+   },
+   "issues": [
+    {
+     "level": "warning",
+     "path": "/series/title",
+     "message": "is empty"
+    },
+    {
+     "level": "warning",
+     "path": "/series/id",
+     "message": "should be a stable, URL-safe id"
+    },
+    {
+     "level": "error",
+     "path": "/series/readingDirection",
+     "message": "must be \"rtl\" or \"ltr\""
+    },
+    {
+     "level": "error",
+     "path": "/series/coverPath",
+     "message": "\"../x.png\" is not a valid archive path"
+    },
+    {
+     "level": "error",
+     "path": "/chapter/releaseDate",
+     "message": "must be an ISO-8601 date or \"\""
+    },
+    {
+     "level": "error",
+     "path": "/chapter/availableLanguages/2",
+     "message": "\"x1\" is not a BCP 47 tag"
+    },
+    {
+     "level": "error",
+     "path": "/chapter/availableLanguages",
+     "message": "lists a language twice"
+    },
+    {
+     "level": "error",
+     "path": "/chapter/defaultLanguage",
+     "message": "must appear in availableLanguages"
+    },
+    {
+     "level": "error",
+     "path": "/chapter/sourceLanguage",
+     "message": "is not a BCP 47 tag"
+    },
+    {
+     "level": "warning",
+     "path": "/chapter/spreadStart",
+     "message": "should be \"alone\" or \"paired\""
+    },
+    {
+     "level": "error",
+     "path": "/fonts/1/id",
+     "message": "duplicate font id \"a\""
+    },
+    {
+     "level": "error",
+     "path": "/fonts/1/format",
+     "message": "must be \"ttf\", \"otf\" or \"woff2\""
+    },
+    {
+     "level": "error",
+     "path": "/fonts/2/id",
+     "message": "is required"
+    },
+    {
+     "level": "error",
+     "path": "/fonts/2/filePath",
+     "message": "\"fonts//b.ttf\" is not a valid archive path"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/0/translations/pt-BR",
+     "message": "language is not in availableLanguages"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/1/id",
+     "message": "duplicate bubble id \"b1\""
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/1/order",
+     "message": "repeats the reading order 1"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/1",
+     "message": "extends past the page edge"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/1/fillColor",
+     "message": "must be #RRGGBB or #RRGGBBAA"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/1/textColor",
+     "message": "must be #RRGGBB"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/1/fontId",
+     "message": "names no font \"nope\""
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/1/fontIds/ja",
+     "message": "names no font \"nope2\""
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/1/translations/pt-BR",
+     "message": "language is not in availableLanguages"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/2",
+     "message": "has a non-positive size"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/2/fontSize",
+     "message": "must be a positive number"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/2/patchPath",
+     "message": "is required"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/2/textBox",
+     "message": "needs finite x, y and positive w, h"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/2/translations/fr",
+     "message": "language is not in availableLanguages"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/2/translations/1x",
+     "message": "key is not a BCP 47 tag"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/2/translations/de",
+     "message": "language is not in availableLanguages"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/2/translations/de",
+     "message": "must not contain U+000D"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/2/sourceText",
+     "message": "must not contain U+000D"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/3",
+     "message": "x/y/w/h must be the bounding box of points"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/3/textBox",
+     "message": "polygon bubbles should set textBox (spec §5.1)"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/3/translations/pt-BR",
+     "message": "language is not in availableLanguages"
+    },
+    {
+     "level": "error",
+     "path": "/pages/0/bubbles/4/points",
+     "message": "a polygon needs at least three points"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/0/bubbles/4/translations/pt-BR",
+     "message": "language is not in availableLanguages"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/1/imagePath",
+     "message": "reuses the image of an earlier page"
+    },
+    {
+     "level": "warning",
+     "path": "/pages/1/index",
+     "message": "should be 2, its position in pages"
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "needs \"hologram\", a feature this library does not know; the chapter may not display as intended"
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "should list \"patch\""
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "should list \"rotation\""
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "should list \"stroke\""
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "should list \"fontIds\""
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "should list \"textColor\""
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "should list \"writingMode\""
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "should list \"richText\""
+    },
+    {
+     "level": "warning",
+     "path": "/requires",
+     "message": "should list \"textBox\""
+    },
+    {
+     "level": "error",
+     "path": "/credits/1/name",
+     "message": "is required"
+    },
+    {
+     "level": "warning",
+     "path": "/credits/1/role",
+     "message": "unknown role \"wizard\" is read as \"other\""
+    }
+   ]
+  },
+  {
+   "name": "no pages",
+   "manifest": {
+    "specVersion": "1.0.0",
+    "series": {
+     "id": "lanterns",
+     "title": "Lanterns of the Night Ward",
+     "originalTitle": "夜回りの灯",
+     "author": "",
+     "artist": "",
+     "publisher": "",
+     "genres": [],
+     "synopsis": "",
+     "readingDirection": "rtl",
+     "coverPath": null
+    },
+    "chapter": {
+     "number": 1,
+     "volume": 1,
+     "title": "The Lanterns Light Themselves",
+     "releaseDate": "2026-12-02",
+     "coverPath": null,
+     "defaultLanguage": "en",
+     "availableLanguages": [
+      "en",
+      "pt-BR"
+     ],
+     "sourceLanguage": "ja"
+    },
+    "fonts": [],
+    "pages": []
+   },
+   "issues": [
+    {
+     "level": "error",
+     "path": "/pages",
+     "message": "needs at least one page"
+    }
+   ]
+  }
+ ],
+ "rich": [
+  {
+   "text": "a **b** *c*",
+   "runs": [
+    {
+     "text": "a ",
+     "bold": false,
+     "italic": false
+    },
+    {
+     "text": "b",
+     "bold": true,
+     "italic": false
+    },
+    {
+     "text": " ",
+     "bold": false,
+     "italic": false
+    },
+    {
+     "text": "c",
+     "bold": false,
+     "italic": true
+    }
+   ],
+   "serialized": "a **b** *c*",
+   "plain": "a b c",
+   "hasRuby": false,
+   "hasMarkup": true,
+   "chars": [
+    "a",
+    " ",
+    "*",
+    "*",
+    "b",
+    "*",
+    "*",
+    " ",
+    "*",
+    "c",
+    "*"
+   ]
+  },
+  {
+   "text": "{漢字|かん|じ}",
+   "runs": [
+    {
+     "text": "漢字",
+     "bold": false,
+     "italic": false,
+     "ruby": [
+      "かん",
+      "じ"
+     ]
+    }
+   ],
+   "serialized": "{漢字|かん|じ}",
+   "plain": "漢字",
+   "hasRuby": true,
+   "hasMarkup": false,
+   "chars": [
+    "{",
+    "漢",
+    "字",
+    "|",
+    "か",
+    "ん",
+    "|",
+    "じ",
+    "}"
+   ]
+  },
+  {
+   "text": "{漢字|かんじ}",
+   "runs": [
+    {
+     "text": "漢字",
+     "bold": false,
+     "italic": false,
+     "ruby": [
+      "かんじ"
+     ]
+    }
+   ],
+   "serialized": "{漢字|かんじ}",
+   "plain": "漢字",
+   "hasRuby": true,
+   "hasMarkup": false,
+   "chars": [
+    "{",
+    "漢",
+    "字",
+    "|",
+    "か",
+    "ん",
+    "じ",
+    "}"
+   ]
+  },
+  {
+   "text": "\\*not\\* {a|} {b|c}",
+   "runs": [
+    {
+     "text": "*not* {a|} ",
+     "bold": false,
+     "italic": false
+    },
+    {
+     "text": "b",
+     "bold": false,
+     "italic": false,
+     "ruby": [
+      "c"
+     ]
+    }
+   ],
+   "serialized": "\\*not\\* \\{a\\|\\} {b|c}",
+   "plain": "*not* {a|} b",
+   "hasRuby": true,
+   "hasMarkup": false,
+   "chars": [
+    "\\",
+    "*",
+    "n",
+    "o",
+    "t",
+    "\\",
+    "*",
+    " ",
+    "{",
+    "a",
+    "|",
+    "}",
+    " ",
+    "{",
+    "b",
+    "|",
+    "c",
+    "}"
+   ]
+  },
+  {
+   "text": "x **y** {z|w} \\{",
+   "runs": [
+    {
+     "text": "x ",
+     "bold": false,
+     "italic": false
+    },
+    {
+     "text": "y",
+     "bold": true,
+     "italic": false
+    },
+    {
+     "text": " ",
+     "bold": false,
+     "italic": false
+    },
+    {
+     "text": "z",
+     "bold": false,
+     "italic": false,
+     "ruby": [
+      "w"
+     ]
+    },
+    {
+     "text": " {",
+     "bold": false,
+     "italic": false
+    }
+   ],
+   "serialized": "x **y** {z|w} \\{",
+   "plain": "x y z {",
+   "hasRuby": true,
+   "hasMarkup": true,
+   "chars": [
+    "x",
+    " ",
+    "*",
+    "*",
+    "y",
+    "*",
+    "*",
+    " ",
+    "{",
+    "z",
+    "|",
+    "w",
+    "}",
+    " ",
+    "\\",
+    "{"
+   ]
+  },
+  {
+   "text": "***both*** end",
+   "runs": [
+    {
+     "text": "both",
+     "bold": true,
+     "italic": true
+    },
+    {
+     "text": " end",
+     "bold": false,
+     "italic": false
+    }
+   ],
+   "serialized": "***both*** end",
+   "plain": "both end",
+   "hasRuby": false,
+   "hasMarkup": true,
+   "chars": [
+    "*",
+    "*",
+    "*",
+    "b",
+    "o",
+    "t",
+    "h",
+    "*",
+    "*",
+    "*",
+    " ",
+    "e",
+    "n",
+    "d"
+   ]
+  },
+  {
+   "text": "*open",
+   "runs": [
+    {
+     "text": "open",
+     "bold": false,
+     "italic": true
+    }
+   ],
+   "serialized": "*open*",
+   "plain": "open",
+   "hasRuby": false,
+   "hasMarkup": true,
+   "chars": [
+    "*",
+    "o",
+    "p",
+    "e",
+    "n"
+   ]
+  },
+  {
+   "text": "{a|b|c}",
+   "runs": [
+    {
+     "text": "a",
+     "bold": false,
+     "italic": false,
+     "ruby": [
+      "bc"
+     ]
+    }
+   ],
+   "serialized": "{a|bc}",
+   "plain": "a",
+   "hasRuby": true,
+   "hasMarkup": false,
+   "chars": [
+    "{",
+    "a",
+    "|",
+    "b",
+    "|",
+    "c",
+    "}"
+   ]
+  },
+  {
+   "text": "{ab|c|d}",
+   "runs": [
+    {
+     "text": "ab",
+     "bold": false,
+     "italic": false,
+     "ruby": [
+      "c",
+      "d"
+     ]
+    }
+   ],
+   "serialized": "{ab|c|d}",
+   "plain": "ab",
+   "hasRuby": true,
+   "hasMarkup": false,
+   "chars": [
+    "{",
+    "a",
+    "b",
+    "|",
+    "c",
+    "|",
+    "d",
+    "}"
+   ]
+  },
+  {
+   "text": "{a\\|b|c}",
+   "runs": [
+    {
+     "text": "a|b",
+     "bold": false,
+     "italic": false,
+     "ruby": [
+      "c"
+     ]
+    }
+   ],
+   "serialized": "{a\\|b|c}",
+   "plain": "a|b",
+   "hasRuby": true,
+   "hasMarkup": false,
+   "chars": [
+    "{",
+    "a",
+    "\\",
+    "|",
+    "b",
+    "|",
+    "c",
+    "}"
+   ]
+  },
+  {
+   "text": "{a{b|c}",
+   "runs": [
+    {
+     "text": "{a",
+     "bold": false,
+     "italic": false
+    },
+    {
+     "text": "b",
+     "bold": false,
+     "italic": false,
+     "ruby": [
+      "c"
+     ]
+    }
+   ],
+   "serialized": "\\{a{b|c}",
+   "plain": "{ab",
+   "hasRuby": true,
+   "hasMarkup": false,
+   "chars": [
+    "{",
+    "a",
+    "{",
+    "b",
+    "|",
+    "c",
+    "}"
+   ]
+  },
+  {
+   "text": "{a|b\n}",
+   "runs": [
+    {
+     "text": "{a|b\n}",
+     "bold": false,
+     "italic": false
+    }
+   ],
+   "serialized": "\\{a\\|b\n\\}",
+   "plain": "{a|b\n}",
+   "hasRuby": false,
+   "hasMarkup": false,
+   "chars": [
+    "{",
+    "a",
+    "|",
+    "b",
+    "\n",
+    "}"
+   ]
+  },
+  {
+   "text": "\\q\\\\",
+   "runs": [
+    {
+     "text": "\\q\\",
+     "bold": false,
+     "italic": false
+    }
+   ],
+   "serialized": "\\\\q\\\\",
+   "plain": "\\q\\",
+   "hasRuby": false,
+   "hasMarkup": false,
+   "chars": [
+    "\\",
+    "q",
+    "\\",
+    "\\"
+   ]
+  },
+  {
+   "text": "**{bold|ruby}**",
+   "runs": [
+    {
+     "text": "bold",
+     "bold": true,
+     "italic": false,
+     "ruby": [
+      "ruby"
+     ]
+    }
+   ],
+   "serialized": "**{bold|ruby}**",
+   "plain": "bold",
+   "hasRuby": true,
+   "hasMarkup": true,
+   "chars": [
+    "*",
+    "*",
+    "{",
+    "b",
+    "o",
+    "l",
+    "d",
+    "|",
+    "r",
+    "u",
+    "b",
+    "y",
+    "}",
+    "*",
+    "*"
+   ]
+  },
+  {
+   "text": "",
+   "runs": [],
+   "serialized": "",
+   "plain": "",
+   "hasRuby": false,
+   "hasMarkup": false,
+   "chars": []
+  },
+  {
+   "text": "*",
+   "runs": [],
+   "serialized": "",
+   "plain": "",
+   "hasRuby": false,
+   "hasMarkup": false,
+   "chars": [
+    "*"
+   ]
+  },
+  {
+   "text": "**",
+   "runs": [],
+   "serialized": "",
+   "plain": "",
+   "hasRuby": false,
+   "hasMarkup": false,
+   "chars": [
+    "*",
+    "*"
+   ]
+  },
+  {
+   "text": "****",
+   "runs": [],
+   "serialized": "",
+   "plain": "",
+   "hasRuby": false,
+   "hasMarkup": false,
+   "chars": [
+    "*",
+    "*",
+    "*",
+    "*"
+   ]
+  },
+  {
+   "text": "a\\",
+   "runs": [
+    {
+     "text": "a\\",
+     "bold": false,
+     "italic": false
+    }
+   ],
+   "serialized": "a\\\\",
+   "plain": "a\\",
+   "hasRuby": false,
+   "hasMarkup": false,
+   "chars": [
+    "a",
+    "\\"
+   ]
+  },
+  {
+   "text": "{|x}",
+   "runs": [
+    {
+     "text": "{|x}",
+     "bold": false,
+     "italic": false
+    }
+   ],
+   "serialized": "\\{\\|x\\}",
+   "plain": "{|x}",
+   "hasRuby": false,
+   "hasMarkup": false,
+   "chars": [
+    "{",
+    "|",
+    "x",
+    "}"
+   ]
+  }
+ ],
+ "furigana": [
+  {
+   "text": "先輩…本当に？",
+   "withReadings": "{先輩|せんぱい}…{本当|ほんとう}に？",
+   "needs": true
+  },
+  {
+   "text": "{先輩|せんぱい}と**本当**",
+   "withReadings": "{先輩|せんぱい}と**{本当|ほんとう}**",
+   "needs": true
+  },
+  {
+   "text": "人々と一緒に東京へ",
+   "withReadings": "{人々|ひとびと}と{一緒|いっしょ}に{東京|とうきょう}へ",
+   "needs": true
+  },
+  {
+   "text": "*本気*で食べる",
+   "withReadings": "*{本気|まじ}*で{食|た}べる",
+   "needs": true
+  },
+  {
+   "text": "ひらがな",
+   "withReadings": "ひらがな",
+   "needs": false
+  },
+  {
+   "text": "夜回りの灯",
+   "withReadings": "{夜回|よまわ}りの灯",
+   "needs": true
+  }
+ ],
+ "levels": [
+  {
+   "text": "{先輩|せんぱい}と{一|いち}",
+   "byLevel": [
+    "{先輩|せんぱい}と{一|いち}",
+    "{先輩|せんぱい}と一",
+    "{先輩|せんぱい}と一",
+    "{先輩|せんぱい}と一",
+    "{先輩|せんぱい}と一",
+    "{先輩|せんぱい}と一",
+    "{先輩|せんぱい}と一",
+    "先輩と一"
+   ]
+  },
+  {
+   "text": "{本気|マジ}",
+   "byLevel": [
+    "{本気|マジ}",
+    "{本気|マジ}",
+    "{本気|マジ}",
+    "{本気|マジ}",
+    "{本気|マジ}",
+    "{本気|マジ}",
+    "{本気|マジ}",
+    "{本気|マジ}"
+   ]
+  },
+  {
+   "text": "{人々|ひとびと}",
+   "byLevel": [
+    "{人々|ひとびと}",
+    "人々",
+    "人々",
+    "人々",
+    "人々",
+    "人々",
+    "人々",
+    "人々"
+   ]
+  },
+  {
+   "text": "{漢字|かん|じ}",
+   "byLevel": [
+    "{漢字|かん|じ}",
+    "{漢|かん}字",
+    "{漢|かん}字",
+    "漢字",
+    "漢字",
+    "漢字",
+    "漢字",
+    "漢字"
+   ]
+  },
+  {
+   "text": "{東京|とうきょう}",
+   "byLevel": [
+    "{東京|とうきょう}",
+    "{東京|とうきょう}",
+    "東京",
+    "東京",
+    "東京",
+    "東京",
+    "東京",
+    "東京"
+   ]
+  },
+  {
+   "text": "{ABC|えーびーしー}",
+   "byLevel": [
+    "{ABC|えーびーしー}",
+    "{ABC|えーびーしー}",
+    "{ABC|えーびーしー}",
+    "{ABC|えーびーしー}",
+    "{ABC|えーびーしー}",
+    "{ABC|えーびーしー}",
+    "{ABC|えーびーしー}",
+    "{ABC|えーびーしー}"
+   ]
+  },
+  {
+   "text": "{夜回|よまわ}り",
+   "byLevel": [
+    "{夜回|よまわ}り",
+    "{夜回|よまわ}り",
+    "夜回り",
+    "夜回り",
+    "夜回り",
+    "夜回り",
+    "夜回り",
+    "夜回り"
+   ]
+  },
+  {
+   "text": "{葛󠄀|くず}",
+   "byLevel": [
+    "{葛󠄀|くず}",
+    "{葛󠄀|くず}",
+    "{葛󠄀|くず}",
+    "{葛󠄀|くず}",
+    "{葛󠄀|くず}",
+    "{葛󠄀|くず}",
+    "{葛󠄀|くず}",
+    "葛󠄀"
+   ]
+  },
+  {
+   "text": "{齟齬|そご}",
+   "byLevel": [
+    "{齟齬|そご}",
+    "{齟齬|そご}",
+    "{齟齬|そご}",
+    "{齟齬|そご}",
+    "{齟齬|そご}",
+    "{齟齬|そご}",
+    "{齟齬|そご}",
+    "{齟齬|そご}"
+   ]
+  }
+ ],
+ "align": [
+  {
+   "surface": "食べる",
+   "reading": "タベル",
+   "parts": [
+    {
+     "text": "食",
+     "ruby": "た"
+    },
+    {
+     "text": "べる"
+    }
+   ]
+  },
+  {
+   "surface": "夜回り",
+   "reading": "ヨマワリ",
+   "parts": [
+    {
+     "text": "夜回",
+     "ruby": "よまわ"
+    },
+    {
+     "text": "り"
+    }
+   ]
+  },
+  {
+   "surface": "です",
+   "reading": "デス",
+   "parts": [
+    {
+     "text": "です"
+    }
+   ]
+  },
+  {
+   "surface": "東京",
+   "reading": "トウキョウ",
+   "parts": [
+    {
+     "text": "東京",
+     "ruby": "とうきょう"
+    }
+   ]
+  },
+  {
+   "surface": "お茶",
+   "reading": "オチャ",
+   "parts": [
+    {
+     "text": "お"
+    },
+    {
+     "text": "茶",
+     "ruby": "ちゃ"
+    }
+   ]
+  },
+  {
+   "surface": "取り扱い",
+   "reading": "トリアツカイ",
+   "parts": [
+    {
+     "text": "取",
+     "ruby": "と"
+    },
+    {
+     "text": "り"
+    },
+    {
+     "text": "扱",
+     "ruby": "あつか"
+    },
+    {
+     "text": "い"
+    }
+   ]
+  },
+  {
+   "surface": "一ヶ月",
+   "reading": "イッカゲツ",
+   "parts": [
+    {
+     "text": "一ヶ月",
+     "ruby": "いっかげつ"
+    }
+   ]
+  },
+  {
+   "surface": "本気",
+   "reading": "マジ",
+   "parts": [
+    {
+     "text": "本気",
+     "ruby": "まじ"
+    }
+   ]
+  },
+  {
+   "surface": "今日",
+   "reading": "*",
+   "parts": [
+    {
+     "text": "今日"
+    }
+   ]
+  }
+ ],
+ "grades": [
+  {
+   "ch": "一",
+   "grade": 1
+  },
+  {
+   "ch": "右",
+   "grade": 1
+  },
+  {
+   "ch": "輩",
+   "grade": 8
+  },
+  {
+   "ch": "齟",
+   "grade": null
+  },
+  {
+   "ch": "々",
+   "grade": null
+  },
+  {
+   "ch": "葛",
+   "grade": 8
+  },
+  {
+   "ch": "󠄀",
+   "grade": null
+  },
+  {
+   "ch": "A",
+   "grade": null
+  }
+ ],
+ "luminance": [
+  {
+   "hex": "#FFFFFF",
+   "value": 1
+  },
+  {
+   "hex": "#000000",
+   "value": 0
+  },
+  {
+   "hex": "#202020",
+   "value": 0.014443843596092545
+  },
+  {
+   "hex": "#808080",
+   "value": 0.2158605001138992
+  },
+  {
+   "hex": "#FF0000",
+   "value": 0.2126
+  },
+  {
+   "hex": "#00ff0080",
+   "value": 0.7152
+  },
+  {
+   "hex": "white",
+   "value": 1
+  },
+  {
+   "hex": " #123456 ",
+   "value": 0.032564668847759735
+  },
+  {
+   "hex": "#abc",
+   "value": 1
+  }
+ ],
+ "tones": [
+  {
+   "y": 0,
+   "value": 0
+  },
+  {
+   "y": 10,
+   "value": 0
+  },
+  {
+   "y": 23,
+   "value": 0
+  },
+  {
+   "y": 24,
+   "value": 5.280000000000001
+  },
+  {
+   "y": 25,
+   "value": 6.460000000000008
+  },
+  {
+   "y": 100,
+   "value": 94.96000000000001
+  },
+  {
+   "y": 127.5,
+   "value": 127.41
+  },
+  {
+   "y": 128,
+   "value": 128
+  },
+  {
+   "y": 200,
+   "value": 212.95999999999998
+  },
+  {
+   "y": 235,
+   "value": 254.26
+  },
+  {
+   "y": 236,
+   "value": 255
+  },
+  {
+   "y": 255,
+   "value": 255
+  }
+ ],
+ "keys": [
+  {
+   "manifest": {
+    "specVersion": "1.0.0",
+    "series": {
+     "id": "lanterns",
+     "title": "Lanterns of the Night Ward",
+     "originalTitle": "夜回りの灯",
+     "author": "",
+     "artist": "",
+     "publisher": "",
+     "genres": [],
+     "synopsis": "",
+     "readingDirection": "rtl",
+     "coverPath": null
+    },
+    "chapter": {
+     "number": 1,
+     "volume": 1,
+     "title": "The Lanterns Light Themselves",
+     "releaseDate": "2026-12-02",
+     "coverPath": null,
+     "defaultLanguage": "en",
+     "availableLanguages": [
+      "en",
+      "pt-BR"
+     ],
+     "sourceLanguage": "ja"
+    },
+    "fonts": [],
+    "pages": [
+     {
+      "index": 1,
+      "imagePath": "pages/001.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": [
+       {
+        "id": "b1",
+        "order": 1,
+        "role": "dialogue",
+        "shape": "ellipse",
+        "x": 100,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Senpai... is it really here?",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？"
+       }
+      ]
+     },
+     {
+      "index": 2,
+      "imagePath": "pages/002.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": []
+     }
+    ]
+   },
+   "key": "lanterns#1#1"
+  },
+  {
+   "manifest": {
+    "specVersion": "1.0.0",
+    "series": {
+     "id": "lanterns",
+     "title": "Lanterns of the Night Ward",
+     "originalTitle": "夜回りの灯",
+     "author": "",
+     "artist": "",
+     "publisher": "",
+     "genres": [],
+     "synopsis": "",
+     "readingDirection": "rtl",
+     "coverPath": null
+    },
+    "chapter": {
+     "number": 10.5,
+     "volume": null,
+     "title": "The Lanterns Light Themselves",
+     "releaseDate": "2026-12-02",
+     "coverPath": null,
+     "defaultLanguage": "en",
+     "availableLanguages": [
+      "en",
+      "pt-BR"
+     ],
+     "sourceLanguage": "ja"
+    },
+    "fonts": [],
+    "pages": [
+     {
+      "index": 1,
+      "imagePath": "pages/001.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": [
+       {
+        "id": "b1",
+        "order": 1,
+        "role": "dialogue",
+        "shape": "ellipse",
+        "x": 100,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Senpai... is it really here?",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？"
+       }
+      ]
+     },
+     {
+      "index": 2,
+      "imagePath": "pages/002.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": []
+     }
+    ]
+   },
+   "key": "lanterns##10.5"
+  }
+ ],
+ "archives": [
+  {
+   "name": "helper",
+   "manifest": {
+    "specVersion": "1.0.0",
+    "series": {
+     "id": "lanterns",
+     "title": "Lanterns of the Night Ward",
+     "originalTitle": "夜回りの灯",
+     "author": "",
+     "artist": "",
+     "publisher": "",
+     "genres": [],
+     "synopsis": "",
+     "readingDirection": "rtl",
+     "coverPath": null
+    },
+    "chapter": {
+     "number": 1,
+     "volume": 1,
+     "title": "The Lanterns Light Themselves",
+     "releaseDate": "2026-12-02",
+     "coverPath": null,
+     "defaultLanguage": "en",
+     "availableLanguages": [
+      "en",
+      "pt-BR"
+     ],
+     "sourceLanguage": "ja"
+    },
+    "fonts": [],
+    "pages": [
+     {
+      "index": 1,
+      "imagePath": "pages/001.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": [
+       {
+        "id": "b1",
+        "order": 1,
+        "role": "dialogue",
+        "shape": "ellipse",
+        "x": 100,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Senpai... is it really here?",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？"
+       }
+      ]
+     },
+     {
+      "index": 2,
+      "imagePath": "pages/002.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": []
+     }
+    ]
+   },
+   "bytes": "UEsDBAoAAAAAAAAAIQARAaJPJgAAACYAAAAIAAAAbWltZXR5cGVhcHBsaWNhdGlvbi92bmQub3Blbi1tYW5nYS1jaGFwdGVyK3ppcFBLAwQKAAAAAAAAACEAWxwa/DAGAAAwBgAADQAAAG1hbmlmZXN0Lmpzb257CiAgInNwZWNWZXJzaW9uIjogIjEuMC4wIiwKICAic2VyaWVzIjogewogICAgImlkIjogImxhbnRlcm5zIiwKICAgICJ0aXRsZSI6ICJMYW50ZXJucyBvZiB0aGUgTmlnaHQgV2FyZCIsCiAgICAib3JpZ2luYWxUaXRsZSI6ICLlpJzlm57jgorjga7nga8iLAogICAgImF1dGhvciI6ICIiLAogICAgImFydGlzdCI6ICIiLAogICAgInB1Ymxpc2hlciI6ICIiLAogICAgImdlbnJlcyI6IFtdLAogICAgInN5bm9wc2lzIjogIiIsCiAgICAicmVhZGluZ0RpcmVjdGlvbiI6ICJydGwiLAogICAgImNvdmVyUGF0aCI6IG51bGwKICB9LAogICJjaGFwdGVyIjogewogICAgIm51bWJlciI6IDEsCiAgICAidm9sdW1lIjogMSwKICAgICJ0aXRsZSI6ICJUaGUgTGFudGVybnMgTGlnaHQgVGhlbXNlbHZlcyIsCiAgICAicmVsZWFzZURhdGUiOiAiMjAyNi0xMi0wMiIsCiAgICAiY292ZXJQYXRoIjogbnVsbCwKICAgICJkZWZhdWx0TGFuZ3VhZ2UiOiAiZW4iLAogICAgImF2YWlsYWJsZUxhbmd1YWdlcyI6IFsKICAgICAgImVuIiwKICAgICAgInB0LUJSIgogICAgXSwKICAgICJzb3VyY2VMYW5ndWFnZSI6ICJqYSIKICB9LAogICJmb250cyI6IFtdLAogICJwYWdlcyI6IFsKICAgIHsKICAgICAgImluZGV4IjogMSwKICAgICAgImltYWdlUGF0aCI6ICJwYWdlcy8wMDEucG5nIiwKICAgICAgIndpZHRoIjogNjAwLAogICAgICAiaGVpZ2h0IjogODUwLAogICAgICAiaXNTcHJlYWQiOiBmYWxzZSwKICAgICAgImdyYXlzY2FsZSI6IHRydWUsCiAgICAgICJidWJibGVzIjogWwogICAgICAgIHsKICAgICAgICAgICJpZCI6ICJiMSIsCiAgICAgICAgICAib3JkZXIiOiAxLAogICAgICAgICAgInJvbGUiOiAiZGlhbG9ndWUiLAogICAgICAgICAgInNoYXBlIjogImVsbGlwc2UiLAogICAgICAgICAgIngiOiAxMDAsCiAgICAgICAgICAieSI6IDEwMCwKICAgICAgICAgICJ3IjogMjAwLAogICAgICAgICAgImgiOiAzMDAsCiAgICAgICAgICAiZmlsbENvbG9yIjogIiNGRkZGRkYiLAogICAgICAgICAgImZvbnRJZCI6IG51bGwsCiAgICAgICAgICAiZm9udFNpemUiOiAyMCwKICAgICAgICAgICJhbGlnbiI6ICJjZW50ZXIiLAogICAgICAgICAgInRyYW5zbGF0aW9ucyI6IHsKICAgICAgICAgICAgImVuIjogIlNlbnBhaS4uLiBpcyBpdCByZWFsbHkgaGVyZT8iLAogICAgICAgICAgICAicHQtQlIiOiAiU2VucGFpLi4uIMOpIG1lc21vIGFxdWk/IgogICAgICAgICAgfSwKICAgICAgICAgICJub3RlcyI6IHsKICAgICAgICAgICAgImVuIjogIlNlbnBhaTogYW4gdXBwZXJjbGFzc21hbi4iCiAgICAgICAgICB9LAogICAgICAgICAgInNvdXJjZVRleHQiOiAie+WFiOi8qXzjgZvjgpPjgbHjgYR94oCm5pys5b2T44Gr44GT44GT44Gn44GZ44GL77yfIgogICAgICAgIH0KICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImluZGV4IjogMiwKICAgICAgImltYWdlUGF0aCI6ICJwYWdlcy8wMDIucG5nIiwKICAgICAgIndpZHRoIjogNjAwLAogICAgICAiaGVpZ2h0IjogODUwLAogICAgICAiaXNTcHJlYWQiOiBmYWxzZSwKICAgICAgImdyYXlzY2FsZSI6IHRydWUsCiAgICAgICJidWJibGVzIjogW10KICAgIH0KICBdCn1QSwMECgAAAAAAAAAhAPmDdzEtAAAALQAAAA0AAABwYWdlcy8wMDEucG5niVBORw0KGgoAAAANSUhEUgAAAlgAAANSCAAAAACc4e/SAAAAAElFTkSuQmCCUEsDBAoAAAAAAAAAIQD5g3cxLQAAAC0AAAANAAAAcGFnZXMvMDAyLnBuZ4lQTkcNChoKAAAADUlIRFIAAAJYAAADUggAAAAAnOHv0gAAAABJRU5ErkJgglBLAQIUAAoAAAAAAAAAIQARAaJPJgAAACYAAAAIAAAAAAAAAAAAAAAAAAAAAABtaW1ldHlwZVBLAQIUAAoAAAAAAAAAIQBbHBr8MAYAADAGAAANAAAAAAAAAAAAAAAAAEwAAABtYW5pZmVzdC5qc29uUEsBAhQACgAAAAAAAAAhAPmDdzEtAAAALQAAAA0AAAAAAAAAAAAAAAAApwYAAHBhZ2VzLzAwMS5wbmdQSwECFAAKAAAAAAAAACEA+YN3MS0AAAAtAAAADQAAAAAAAAAAAAAAAAD/BgAAcGFnZXMvMDAyLnBuZ1BLBQYAAAAABAAEAOcAAABXBwAAAAA="
+  },
+  {
+   "name": "requires",
+   "manifest": {
+    "specVersion": "1.0.0",
+    "series": {
+     "id": "lanterns",
+     "title": "Lanterns of the Night Ward",
+     "originalTitle": "夜回りの灯",
+     "author": "",
+     "artist": "",
+     "publisher": "",
+     "genres": [],
+     "synopsis": "",
+     "readingDirection": "rtl",
+     "coverPath": null
+    },
+    "chapter": {
+     "number": 1,
+     "volume": 1,
+     "title": "The Lanterns Light Themselves",
+     "releaseDate": "2026-12-02",
+     "coverPath": null,
+     "defaultLanguage": "en",
+     "availableLanguages": [
+      "en",
+      "pt-BR"
+     ],
+     "sourceLanguage": "ja"
+    },
+    "fonts": [],
+    "pages": [
+     {
+      "index": 1,
+      "imagePath": "pages/001.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": [
+       {
+        "id": "b1",
+        "order": 1,
+        "role": "dialogue",
+        "shape": "ellipse",
+        "x": 100,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "**Senpai!**",
+         "pt-BR": "Senpai... é mesmo aqui?"
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？",
+        "stroke": {
+         "color": "#FFFFFF",
+         "width": 3
+        }
+       }
+      ]
+     },
+     {
+      "index": 2,
+      "imagePath": "pages/002.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": []
+     }
+    ]
+   },
+   "bytes": "UEsDBAoAAAAAAAAAIQARAaJPJgAAACYAAAAIAAAAbWltZXR5cGVhcHBsaWNhdGlvbi92bmQub3Blbi1tYW5nYS1jaGFwdGVyK3ppcFBLAwQKAAAAAAAAACEAUPu+x6sGAACrBgAADQAAAG1hbmlmZXN0Lmpzb257CiAgInNwZWNWZXJzaW9uIjogIjEuMC4wIiwKICAic2VyaWVzIjogewogICAgImlkIjogImxhbnRlcm5zIiwKICAgICJ0aXRsZSI6ICJMYW50ZXJucyBvZiB0aGUgTmlnaHQgV2FyZCIsCiAgICAib3JpZ2luYWxUaXRsZSI6ICLlpJzlm57jgorjga7nga8iLAogICAgImF1dGhvciI6ICIiLAogICAgImFydGlzdCI6ICIiLAogICAgInB1Ymxpc2hlciI6ICIiLAogICAgImdlbnJlcyI6IFtdLAogICAgInN5bm9wc2lzIjogIiIsCiAgICAicmVhZGluZ0RpcmVjdGlvbiI6ICJydGwiLAogICAgImNvdmVyUGF0aCI6IG51bGwKICB9LAogICJjaGFwdGVyIjogewogICAgIm51bWJlciI6IDEsCiAgICAidm9sdW1lIjogMSwKICAgICJ0aXRsZSI6ICJUaGUgTGFudGVybnMgTGlnaHQgVGhlbXNlbHZlcyIsCiAgICAicmVsZWFzZURhdGUiOiAiMjAyNi0xMi0wMiIsCiAgICAiY292ZXJQYXRoIjogbnVsbCwKICAgICJkZWZhdWx0TGFuZ3VhZ2UiOiAiZW4iLAogICAgImF2YWlsYWJsZUxhbmd1YWdlcyI6IFsKICAgICAgImVuIiwKICAgICAgInB0LUJSIgogICAgXSwKICAgICJzb3VyY2VMYW5ndWFnZSI6ICJqYSIKICB9LAogICJmb250cyI6IFtdLAogICJwYWdlcyI6IFsKICAgIHsKICAgICAgImluZGV4IjogMSwKICAgICAgImltYWdlUGF0aCI6ICJwYWdlcy8wMDEucG5nIiwKICAgICAgIndpZHRoIjogNjAwLAogICAgICAiaGVpZ2h0IjogODUwLAogICAgICAiaXNTcHJlYWQiOiBmYWxzZSwKICAgICAgImdyYXlzY2FsZSI6IHRydWUsCiAgICAgICJidWJibGVzIjogWwogICAgICAgIHsKICAgICAgICAgICJpZCI6ICJiMSIsCiAgICAgICAgICAib3JkZXIiOiAxLAogICAgICAgICAgInJvbGUiOiAiZGlhbG9ndWUiLAogICAgICAgICAgInNoYXBlIjogImVsbGlwc2UiLAogICAgICAgICAgIngiOiAxMDAsCiAgICAgICAgICAieSI6IDEwMCwKICAgICAgICAgICJ3IjogMjAwLAogICAgICAgICAgImgiOiAzMDAsCiAgICAgICAgICAiZmlsbENvbG9yIjogIiNGRkZGRkYiLAogICAgICAgICAgImZvbnRJZCI6IG51bGwsCiAgICAgICAgICAiZm9udFNpemUiOiAyMCwKICAgICAgICAgICJhbGlnbiI6ICJjZW50ZXIiLAogICAgICAgICAgInRyYW5zbGF0aW9ucyI6IHsKICAgICAgICAgICAgImVuIjogIioqU2VucGFpISoqIiwKICAgICAgICAgICAgInB0LUJSIjogIlNlbnBhaS4uLiDDqSBtZXNtbyBhcXVpPyIKICAgICAgICAgIH0sCiAgICAgICAgICAibm90ZXMiOiB7CiAgICAgICAgICAgICJlbiI6ICJTZW5wYWk6IGFuIHVwcGVyY2xhc3NtYW4uIgogICAgICAgICAgfSwKICAgICAgICAgICJzb3VyY2VUZXh0IjogInvlhYjovKl844Gb44KT44Gx44GEfeKApuacrOW9k+OBq+OBk+OBk+OBp+OBmeOBi++8nyIsCiAgICAgICAgICAic3Ryb2tlIjogewogICAgICAgICAgICAiY29sb3IiOiAiI0ZGRkZGRiIsCiAgICAgICAgICAgICJ3aWR0aCI6IDMKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpbmRleCI6IDIsCiAgICAgICJpbWFnZVBhdGgiOiAicGFnZXMvMDAyLnBuZyIsCiAgICAgICJ3aWR0aCI6IDYwMCwKICAgICAgImhlaWdodCI6IDg1MCwKICAgICAgImlzU3ByZWFkIjogZmFsc2UsCiAgICAgICJncmF5c2NhbGUiOiB0cnVlLAogICAgICAiYnViYmxlcyI6IFtdCiAgICB9CiAgXSwKICAicmVxdWlyZXMiOiBbCiAgICAic3Ryb2tlIiwKICAgICJyaWNoVGV4dCIKICBdCn1QSwMECgAAAAAAAAAhAPmDdzEtAAAALQAAAA0AAABwYWdlcy8wMDEucG5niVBORw0KGgoAAAANSUhEUgAAAlgAAANSCAAAAACc4e/SAAAAAElFTkSuQmCCUEsDBAoAAAAAAAAAIQD5g3cxLQAAAC0AAAANAAAAcGFnZXMvMDAyLnBuZ4lQTkcNChoKAAAADUlIRFIAAAJYAAADUggAAAAAnOHv0gAAAABJRU5ErkJgglBLAQIUAAoAAAAAAAAAIQARAaJPJgAAACYAAAAIAAAAAAAAAAAAAAAAAAAAAABtaW1ldHlwZVBLAQIUAAoAAAAAAAAAIQBQ+77HqwYAAKsGAAANAAAAAAAAAAAAAAAAAEwAAABtYW5pZmVzdC5qc29uUEsBAhQACgAAAAAAAAAhAPmDdzEtAAAALQAAAA0AAAAAAAAAAAAAAAAAIgcAAHBhZ2VzLzAwMS5wbmdQSwECFAAKAAAAAAAAACEA+YN3MS0AAAAtAAAADQAAAAAAAAAAAAAAAAB6BwAAcGFnZXMvMDAyLnBuZ1BLBQYAAAAABAAEAOcAAADSBwAAAAA="
+  },
+  {
+   "name": "everything",
+   "manifest": {
+    "specVersion": "1.0.0",
+    "series": {
+     "id": "lanterns",
+     "title": "Lanterns of the Night Ward",
+     "originalTitle": "夜回りの灯",
+     "author": "",
+     "artist": "",
+     "publisher": "",
+     "genres": [],
+     "synopsis": "",
+     "readingDirection": "rtl",
+     "coverPath": null
+    },
+    "chapter": {
+     "number": 1,
+     "volume": 1,
+     "title": "The Lanterns Light Themselves",
+     "releaseDate": "2026-12-02",
+     "coverPath": null,
+     "defaultLanguage": "en",
+     "availableLanguages": [
+      "en",
+      "pt-BR"
+     ],
+     "sourceLanguage": "ja"
+    },
+    "fonts": [],
+    "pages": [
+     {
+      "index": 1,
+      "imagePath": "pages/001.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": [
+       {
+        "id": "b1",
+        "order": 1,
+        "role": "dialogue",
+        "shape": "polygon",
+        "x": 100,
+        "y": 100,
+        "w": 200,
+        "h": 300,
+        "fillColor": "#FFFFFF",
+        "fontId": null,
+        "fontSize": 20,
+        "align": "center",
+        "translations": {
+         "en": "Unicode: \u0001 \"quoted\" \\ é 𠮟  "
+        },
+        "notes": {
+         "en": "Senpai: an upperclassman."
+        },
+        "sourceText": "{先輩|せんぱい}…本当にここですか？",
+        "rotation": -8,
+        "feather": 2.5,
+        "textBox": {
+         "x": 140,
+         "y": 280,
+         "w": 260,
+         "h": 140
+        },
+        "fontIds": {
+         "ja": "x"
+        },
+        "review": {
+         "en": "draft"
+        },
+        "writingMode": "vertical",
+        "textColor": "#123456",
+        "points": [
+         [
+          100,
+          100
+         ],
+         [
+          300,
+          100
+         ],
+         [
+          200,
+          400
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "index": 2,
+      "imagePath": "pages/002.png",
+      "width": 600,
+      "height": 850,
+      "isSpread": false,
+      "grayscale": true,
+      "bubbles": []
+     }
+    ],
+    "credits": [
+     {
+      "role": "translator",
+      "name": "T",
+      "language": "en"
+     },
+     {
+      "role": "cleaner",
+      "name": "C",
+      "language": null
+     }
+    ],
+    "rights": {
+     "artwork": {
+      "holder": "© 2026",
+      "license": null
+     },
+     "translations": {
+      "en": {
+       "holder": "X",
+       "license": "CC-BY-4.0"
+      }
+     }
+    },
+    "styles": [
+     {
+      "id": "s",
+      "name": "S",
+      "role": "shout",
+      "fontId": null,
+      "fontSize": 40,
+      "align": "center",
+      "fillColor": "#FFFFFF",
+      "stroke": {
+       "color": "#FFFFFF",
+       "width": 3
+      }
+     }
+    ]
+   },
+   "bytes": "UEsDBAoAAAAAAAAAIQARAaJPJgAAACYAAAAIAAAAbWltZXR5cGVhcHBsaWNhdGlvbi92bmQub3Blbi1tYW5nYS1jaGFwdGVyK3ppcFBLAwQKAAAAAAAAACEAn5H/MVYLAABWCwAADQAAAG1hbmlmZXN0Lmpzb257CiAgInNwZWNWZXJzaW9uIjogIjEuMC4wIiwKICAic2VyaWVzIjogewogICAgImlkIjogImxhbnRlcm5zIiwKICAgICJ0aXRsZSI6ICJMYW50ZXJucyBvZiB0aGUgTmlnaHQgV2FyZCIsCiAgICAib3JpZ2luYWxUaXRsZSI6ICLlpJzlm57jgorjga7nga8iLAogICAgImF1dGhvciI6ICIiLAogICAgImFydGlzdCI6ICIiLAogICAgInB1Ymxpc2hlciI6ICIiLAogICAgImdlbnJlcyI6IFtdLAogICAgInN5bm9wc2lzIjogIiIsCiAgICAicmVhZGluZ0RpcmVjdGlvbiI6ICJydGwiLAogICAgImNvdmVyUGF0aCI6IG51bGwKICB9LAogICJjaGFwdGVyIjogewogICAgIm51bWJlciI6IDEsCiAgICAidm9sdW1lIjogMSwKICAgICJ0aXRsZSI6ICJUaGUgTGFudGVybnMgTGlnaHQgVGhlbXNlbHZlcyIsCiAgICAicmVsZWFzZURhdGUiOiAiMjAyNi0xMi0wMiIsCiAgICAiY292ZXJQYXRoIjogbnVsbCwKICAgICJkZWZhdWx0TGFuZ3VhZ2UiOiAiZW4iLAogICAgImF2YWlsYWJsZUxhbmd1YWdlcyI6IFsKICAgICAgImVuIiwKICAgICAgInB0LUJSIgogICAgXSwKICAgICJzb3VyY2VMYW5ndWFnZSI6ICJqYSIKICB9LAogICJmb250cyI6IFtdLAogICJwYWdlcyI6IFsKICAgIHsKICAgICAgImluZGV4IjogMSwKICAgICAgImltYWdlUGF0aCI6ICJwYWdlcy8wMDEucG5nIiwKICAgICAgIndpZHRoIjogNjAwLAogICAgICAiaGVpZ2h0IjogODUwLAogICAgICAiaXNTcHJlYWQiOiBmYWxzZSwKICAgICAgImdyYXlzY2FsZSI6IHRydWUsCiAgICAgICJidWJibGVzIjogWwogICAgICAgIHsKICAgICAgICAgICJpZCI6ICJiMSIsCiAgICAgICAgICAib3JkZXIiOiAxLAogICAgICAgICAgInJvbGUiOiAiZGlhbG9ndWUiLAogICAgICAgICAgInNoYXBlIjogInBvbHlnb24iLAogICAgICAgICAgIngiOiAxMDAsCiAgICAgICAgICAieSI6IDEwMCwKICAgICAgICAgICJ3IjogMjAwLAogICAgICAgICAgImgiOiAzMDAsCiAgICAgICAgICAiZmlsbENvbG9yIjogIiNGRkZGRkYiLAogICAgICAgICAgImZvbnRJZCI6IG51bGwsCiAgICAgICAgICAiZm9udFNpemUiOiAyMCwKICAgICAgICAgICJhbGlnbiI6ICJjZW50ZXIiLAogICAgICAgICAgInRyYW5zbGF0aW9ucyI6IHsKICAgICAgICAgICAgImVuIjogIlVuaWNvZGU6IFx1MDAwMSBcInF1b3RlZFwiIFxcIMOpIPCgrp8g4oCoIgogICAgICAgICAgfSwKICAgICAgICAgICJub3RlcyI6IHsKICAgICAgICAgICAgImVuIjogIlNlbnBhaTogYW4gdXBwZXJjbGFzc21hbi4iCiAgICAgICAgICB9LAogICAgICAgICAgInNvdXJjZVRleHQiOiAie+WFiOi8qXzjgZvjgpPjgbHjgYR94oCm5pys5b2T44Gr44GT44GT44Gn44GZ44GL77yfIiwKICAgICAgICAgICJyb3RhdGlvbiI6IC04LAogICAgICAgICAgImZlYXRoZXIiOiAyLjUsCiAgICAgICAgICAidGV4dEJveCI6IHsKICAgICAgICAgICAgIngiOiAxNDAsCiAgICAgICAgICAgICJ5IjogMjgwLAogICAgICAgICAgICAidyI6IDI2MCwKICAgICAgICAgICAgImgiOiAxNDAKICAgICAgICAgIH0sCiAgICAgICAgICAiZm9udElkcyI6IHsKICAgICAgICAgICAgImphIjogIngiCiAgICAgICAgICB9LAogICAgICAgICAgInJldmlldyI6IHsKICAgICAgICAgICAgImVuIjogImRyYWZ0IgogICAgICAgICAgfSwKICAgICAgICAgICJ3cml0aW5nTW9kZSI6ICJ2ZXJ0aWNhbCIsCiAgICAgICAgICAidGV4dENvbG9yIjogIiMxMjM0NTYiLAogICAgICAgICAgInBvaW50cyI6IFsKICAgICAgICAgICAgWwogICAgICAgICAgICAgIDEwMCwKICAgICAgICAgICAgICAxMDAKICAgICAgICAgICAgXSwKICAgICAgICAgICAgWwogICAgICAgICAgICAgIDMwMCwKICAgICAgICAgICAgICAxMDAKICAgICAgICAgICAgXSwKICAgICAgICAgICAgWwogICAgICAgICAgICAgIDIwMCwKICAgICAgICAgICAgICA0MDAKICAgICAgICAgICAgXQogICAgICAgICAgXQogICAgICAgIH0KICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImluZGV4IjogMiwKICAgICAgImltYWdlUGF0aCI6ICJwYWdlcy8wMDIucG5nIiwKICAgICAgIndpZHRoIjogNjAwLAogICAgICAiaGVpZ2h0IjogODUwLAogICAgICAiaXNTcHJlYWQiOiBmYWxzZSwKICAgICAgImdyYXlzY2FsZSI6IHRydWUsCiAgICAgICJidWJibGVzIjogW10KICAgIH0KICBdLAogICJjcmVkaXRzIjogWwogICAgewogICAgICAicm9sZSI6ICJ0cmFuc2xhdG9yIiwKICAgICAgIm5hbWUiOiAiVCIsCiAgICAgICJsYW5ndWFnZSI6ICJlbiIKICAgIH0sCiAgICB7CiAgICAgICJyb2xlIjogImNsZWFuZXIiLAogICAgICAibmFtZSI6ICJDIiwKICAgICAgImxhbmd1YWdlIjogbnVsbAogICAgfQogIF0sCiAgInJpZ2h0cyI6IHsKICAgICJhcnR3b3JrIjogewogICAgICAiaG9sZGVyIjogIsKpIDIwMjYiLAogICAgICAibGljZW5zZSI6IG51bGwKICAgIH0sCiAgICAidHJhbnNsYXRpb25zIjogewogICAgICAiZW4iOiB7CiAgICAgICAgImhvbGRlciI6ICJYIiwKICAgICAgICAibGljZW5zZSI6ICJDQy1CWS00LjAiCiAgICAgIH0KICAgIH0KICB9LAogICJzdHlsZXMiOiBbCiAgICB7CiAgICAgICJpZCI6ICJzIiwKICAgICAgIm5hbWUiOiAiUyIsCiAgICAgICJyb2xlIjogInNob3V0IiwKICAgICAgImZvbnRJZCI6IG51bGwsCiAgICAgICJmb250U2l6ZSI6IDQwLAogICAgICAiYWxpZ24iOiAiY2VudGVyIiwKICAgICAgImZpbGxDb2xvciI6ICIjRkZGRkZGIiwKICAgICAgInN0cm9rZSI6IHsKICAgICAgICAiY29sb3IiOiAiI0ZGRkZGRiIsCiAgICAgICAgIndpZHRoIjogMwogICAgICB9CiAgICB9CiAgXSwKICAicmVxdWlyZXMiOiBbCiAgICAicG9seWdvbiIsCiAgICAicm90YXRpb24iLAogICAgImZvbnRJZHMiLAogICAgInRleHRDb2xvciIsCiAgICAid3JpdGluZ01vZGUiLAogICAgInRleHRCb3giCiAgXQp9UEsDBAoAAAAAAAAAIQD5g3cxLQAAAC0AAAANAAAAcGFnZXMvMDAxLnBuZ4lQTkcNChoKAAAADUlIRFIAAAJYAAADUggAAAAAnOHv0gAAAABJRU5ErkJgglBLAwQKAAAAAAAAACEA+YN3MS0AAAAtAAAADQAAAHBhZ2VzLzAwMi5wbmeJUE5HDQoaCgAAAA1JSERSAAACWAAAA1IIAAAAAJzh79IAAAAASUVORK5CYIJQSwMECgAAAAAAAAAhAKwqk9gCAAAAAgAAABAAAABleHRyYS9yZWFkbWUudHh0aGlQSwECFAAKAAAAAAAAACEAEQGiTyYAAAAmAAAACAAAAAAAAAAAAAAAAAAAAAAAbWltZXR5cGVQSwECFAAKAAAAAAAAACEAn5H/MVYLAABWCwAADQAAAAAAAAAAAAAAAABMAAAAbWFuaWZlc3QuanNvblBLAQIUAAoAAAAAAAAAIQD5g3cxLQAAAC0AAAANAAAAAAAAAAAAAAAAAM0LAABwYWdlcy8wMDEucG5nUEsBAhQACgAAAAAAAAAhAPmDdzEtAAAALQAAAA0AAAAAAAAAAAAAAAAAJQwAAHBhZ2VzLzAwMi5wbmdQSwECFAAKAAAAAAAAACEArCqT2AIAAAACAAAAEAAAAAAAAAAAAAAAAAB9DAAAZXh0cmEvcmVhZG1lLnR4dFBLBQYAAAAABQAFACUBAACtDAAAAAA="
+  }
+ ]
+}
