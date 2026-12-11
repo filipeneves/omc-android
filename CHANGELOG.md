@@ -3,7 +3,7 @@
 ## 1.0.0
 
 First release, following Open Manga Chapter specification 1.0.0. A Kotlin port of
-`@filipeneves/omc` 1.0.0 with the same behaviour.
+`@nelen/omc-js` 1.0.0 with the same behaviour.
 
 `omc-core` (Kotlin/JVM, no dependencies besides the Kotlin standard library):
 
