@@ -23,7 +23,7 @@ jobs:
       - run: ./gradlew --no-daemon :omc-core:test :omc-android:testDebugUnitTest :omc-android:assembleRelease :omc-android:lint
       - run: ./gradlew --no-daemon publishToMavenLocal
       - if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: reports
           path: |
