@@ -2,7 +2,7 @@
 
 Read, validate, write, lay out and render **Open Manga Chapter** (`.omc`) files on Android and
 the JVM. Follows specification 1.0.0. A Kotlin port of the JavaScript library
-[`@openmangachapter/omc`](https://github.com/filipeneves/omc-js), with the same behaviour, plus
+[`@filipeneves/omc`](https://github.com/filipeneves/omc-js), with the same behaviour, plus
 Android rendering and a ready-made page view.
 
 It handles a chapter the way the OMC Reader desktop app does, so an app built on it shows the
